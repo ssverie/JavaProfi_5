@@ -1,0 +1,24 @@
+# Build-Output (Maven)
+target/
+
+# IDE - Eclipse
+.classpath
+.project
+.settings/
+
+# IDE - IntelliJ
+.idea/
+*.iml
+
+# IDE - VS Code
+.vscode/
+
+# Kompilierte Klassen
+*.class
+
+# Log-Dateien
+*.log
+
+# OS-Dateien
+Thumbs.db
+.DS_Store
